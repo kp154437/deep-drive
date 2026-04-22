@@ -1,0 +1,6 @@
+CompileFlags:
+  Add: 
+    - "-idirafterD:/deep drive/w64devkit/x86_64-w64-mingw32/include"
+    - "-idirafterD:/deep drive/w64devkit/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++"
+    - "-idirafterD:/deep drive/w64devkit/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32"
+    - "-std=c++17"

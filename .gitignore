@@ -1,0 +1,28 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# Logs
+*.log
+compile_gui_log.txt
+compile_log.txt
+test_log.txt
+test_output.log
+
+# IDE / Tool configuration
+.clangd/
+compile_flags.txt
+
+# External Tools
+w64devkit/
+w64devkit.exe
+
+# Temporary / Output data
+test_drive.raw
+recovered_g_drive/
+test_recovery_out/
+
+# Build artifacts
+build/
+bin/
